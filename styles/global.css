@@ -48,3 +48,4 @@ body {
 .empty{color:var(--muted);padding:20px;text-align:center}
 .noo-footer{padding:18px 28px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;color:var(--muted);font-size:13px}
 @media (max-width:900px){.noo-main{grid-template-columns:1fr;padding:16px}.status{display:none}}
+
