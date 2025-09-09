@@ -1,3 +1,4 @@
+// pages/index.js
 import React, { useEffect, useState } from 'react';
 import { supabase } from '../lib/supabaseClient';
 import { useWallet } from '@solana/wallet-adapter-react';
@@ -308,7 +309,7 @@ export default function NooSpace() {
                     <button onClick={async () => {
                       if (!wallet) return alert('Connect to sacrifice.');
                       if (balance < SACRIFICE_AMOUNT) return alert('Not enough NOO to sacrifice.');
-                      const ok = confirm(`Sacrifice ${SACRIFICE_AMOUNT} NOO to highlight this post?`);
+                      const ok = confirm(`Sacrifice {SACRIFICE_AMOUNT} NOO to highlight this post?`);
                       if (!ok) return;
 
                       const newBalance = await addOrUpdateBalance(wallet, -SACRIFICE_AMOUNT);
@@ -339,6 +340,7 @@ export default function NooSpace() {
     </div>
   );
 }
+
 
 
 
